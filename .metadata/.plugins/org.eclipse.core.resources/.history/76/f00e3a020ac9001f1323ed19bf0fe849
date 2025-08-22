@@ -1,0 +1,29 @@
+package practice;
+
+import java.util.Scanner;
+
+public class none {
+	
+	    static void bot(){
+	    	 Scanner scan = new Scanner(System.in);
+	    	 System.out.println("Enter Message!");
+	    	 int num = scan.nextInt();
+	    	 if(num == 1) {
+	    		 System.out.println("Order confirmed");
+	    	 }else if (num == 2) {
+	    		 System.out.println("info@sololearn.com");
+	    	 }else {
+	    		 System.out.println("Try again");
+	    	 }
+	    
+	        
+	       
+
+
+	    }
+
+	public static void main(String[] args) {
+		bot();
+	}
+
+}

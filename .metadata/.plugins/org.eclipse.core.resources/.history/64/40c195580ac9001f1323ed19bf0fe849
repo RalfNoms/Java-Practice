@@ -1,0 +1,21 @@
+package practice;
+
+import java.util.Scanner;
+
+public class none {
+	
+	    static void sum(int a , int b){
+	    	System.out.println(a + b);
+	    	
+	    }
+	    
+	        
+	    
+
+	public static void main(String[] args) {
+		int y = 8;
+		int x = 11;
+		sum(x,y);
+	}
+
+}
